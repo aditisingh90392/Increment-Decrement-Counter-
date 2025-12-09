@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+body{
+    background-color:rgb(2, 31, 85);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    height: 100vh;
+    color:white;
+    font-size: 40px;
+}
+#main{
+    display: flex;
+    gap: 1rem;
+}
+button{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height:4rem ;
+    width: 4rem;
+    border: none;
+    box-shadow: 0px 0px 0px gray;
+    font-weight: bold;
+    font-size: 2rem;
+    border-radius: 50%;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
